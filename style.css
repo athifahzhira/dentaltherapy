@@ -1,0 +1,76 @@
+ 
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #e8f0e6;
+        }
+
+        header {
+            background-color: #88a2c7;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .profile {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .profile img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #88a2c7;
+            margin-right: 30px;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-info h2 {
+            margin-top: 0;
+            color: #e4a3dc;
+        }
+
+        .section {
+            padding: 20px 30px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .section h3 {
+            color: #88a2c7;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #88a2c7;
+            color: white;
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile img {
+                margin: 0 0 20px 0;
+            }
+        }
